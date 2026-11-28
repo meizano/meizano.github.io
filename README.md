@@ -1,26 +1,14 @@
-## Selamat Datang di profil Meizano Ardhi Muhammad
+# meizano.github.io
 
-![Meizano Ardhi Muhammad](./img/meizano.jpg)
+Source of the public site **https://meizano.github.io**.
 
-Kunjungi  [meizano.github.io](https://meizano.github.io) untuk melihat profil.
+This branch is auto-published from the private repo
+[meizano/meizanoam](https://github.com/meizano/meizanoam)
+(Meizano Virtual Reality Pavilion) by the
+**Publish to public site** GitHub Actions workflow.
 
-### Informasi berkas
+To publish a new version: open `meizanoam` -> Actions ->
+**Publish to public site** -> **Run workflow** (branch `main`).
 
-- `index.html` memuat informasi mengenai profil **Meizano Ardhi Muhammad** dalam empat halaman: tentang, publikasi, proyek, dan kontak.
-- `css` memuat berkas untuk gaya tampilan. _Saat ini hanya 1 berkas (style.css)_
-- `js` memuat berkas javascript untuk navigasi antarhalaman (scripts.js)
-- `img` memuat gambar. 
-
-### Pembaruan terakhir (November 2026)
-
-- Memperbarui jabatan akademik (Lektor) dan menambahkan status studi doktor di Universiti Teknikal Malaysia Melaka (sejak 2024).
-- Menambahkan halaman publikasi terpilih (2018–2025) lengkap dengan tautan DOI.
-- Mengisi halaman proyek dan halaman kontak (ORCID, Google Scholar, SINTA, Scopus, GitHub).
-- Menambahkan navigasi antarhalaman dengan javascript (To Do lama sudah selesai).
-
-### To Do
-```markdown 
-Hal yang mungkin harus dilakukan:
-```
-1. Menambahkan lebih banyak proyek pada halaman proyek
-2. Menggabungkan daftar publikasi secara otomatis dari ORCID/BibTeX
+The previous static portfolio is preserved in the
+`portfolio-backup` branch of this repo.
