@@ -8,7 +8,7 @@ body {
 
 .container {
     display: flex;
-    height:100vh; /* memakai seluruh tinggi yang tampil di layar */
+    min-height:100vh; /* memakai seluruh tinggi yang tampil di layar, tetap tumbuh jika konten lebih panjang */
     flex-direction:column; /* Agar flex-grow dapat memakai seluruh ruang tersisa */
     background-color: beige;
 }
@@ -73,6 +73,24 @@ p {
 }
 div.nav li {
     display: inline-block;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav a {
+    color: darkred;
+    font-weight: bold;
+    padding: 0.3em 0.6em;
+    display: inline-block;
+}
+
+.nav a:hover {
+    background-color: darkred;
+    color: white;
 }
 
 .page {

@@ -1,32 +1,21 @@
-function removePage(){
+// Navigasi antarhalaman: tampilkan satu .page sesuai tautan nav yang diklik
+function showPage(id) {
     var allpage = document.querySelectorAll(".page");
-    for(var i = 0; i < allpage.length; i++)
-        {
-            allpage[i].style.display = "none";
+    for (var i = 0; i < allpage.length; i++) {
+        allpage[i].style.display = "none";
+        if (allpage[i].id === id) {
+            allpage[i].style.display = "inline-block";
         }
+    }
 }
 
-var about = document.querySelector("div#about");
-var projects = document.querySelector("div#projects");
-var contact = document.querySelector("div#contact");
+var navlinks = document.querySelectorAll(".nav a");
+for (var i = 0; i < navlinks.length; i++) {
+    navlinks[i].addEventListener("click", function (event) {
+        event.preventDefault();
+        showPage(this.getAttribute("href").substring(1));
+    });
+}
 
-about.style.display ="inline-block";
-
-var aboutbtn = document.querySelector("a#about");
-var projectsbtn = document.querySelector("a#projects");
-var contactbtn = document.querySelector("a#contact");
-
-
-
-aboutbtn.addEventListener("click", function(){
-    removePage();
-    about.style.display ="inline-block";
-});
-projectsbtn.addEventListener("click", function(){
-    removePage();
-    projects.style.display ="inline-block";
-});
-contactbtn.addEventListener("click", function(){
-    removePage();
-    contact.style.display ="inline-block";
-});
+// halaman yang tampil saat situs pertama kali dibuka
+showPage("about");
